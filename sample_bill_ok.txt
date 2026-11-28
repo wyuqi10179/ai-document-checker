@@ -1,0 +1,9 @@
+Water Bill — Sample (fake data, for testing only)
+Customer: Alex Chen
+Address: 45 Collins Street, Melbourne VIC 3000
+Meter reading: 1232
+Last meter reading: 1220
+Usage: 12 kL
+Last month usage: 11 kL
+Amount due: $42.10
+Due date: 15 December 2026

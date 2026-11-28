@@ -1,0 +1,9 @@
+Water Bill — Sample (fake data, for testing only)
+Customer: Jane Smith
+Address: 123 Swanston Street, Melbourne VIC 3000
+Meter reading: 1265
+Last meter reading: 1220
+Usage: 45 kL
+Last month usage: 12 kL
+Amount due: $89.50
+Due date: 15 December 2026
